@@ -1,0 +1,19 @@
+Weekly Summary Report
+Week Start  : 2026-04-06
+Week End    : 2026-04-12
+Total PnL   : 7009.49
+Max Profit  : 1000.00
+Max Loss    : -500.00
+Avg Profit  : 834.39
+Avg Loss    : -500.00
+
+Portfolio Performance
+Starting Capital : 100000.00
+Ending Capital   : 107009.49
+Net Change       : +7009.49
+Return %         : +7.0095%
+
+Trades Taken     : 10
+Winning Trades   : 9
+Losing Trades    : 1
+Win Rate         : 90.0%

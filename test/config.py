@@ -1,0 +1,20 @@
+
+API_KEY = "69eb0e81eaccb7.87698307"   
+
+TICKERS = [
+    "AAPL.US", "NVDA.US", "MSTR.US", "COIN.US", "GOOGL.US",
+    "TSLA.US", "MSFT.US", "AMZN.US", "META.US", "NFLX.US"
+]
+
+WEEK_START = "2026-04-06"
+WEEK_END   = "2026-04-12"
+
+#Strategy 
+SENTIMENT_THRESHOLD = 0.5   
+TOTAL_CAPITAL = 100000.0
+STOP_LOSS_PCT = 0.05         # 5%
+TARGET_PCT = 0.10            # 10%
+
+
+CSV_FILE = "New1.csv"
+TXT_FILE = "New1.txt"
